@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Style 3 : Gynécologie</title>
+    <style>
+        body { background-color: #faf8f5; color: #222; font-family: 'Courier New', monospace; padding: 6vw; line-height: 1.6; font-size: 1.2rem; text-transform: uppercase; }
+        h1 { text-align: center; border: 4px double #222; padding: 10px; margin-bottom: 40px; }
+        .statement { text-indent: 50px; text-align: justify; margin-bottom: 20px; }
+        .redacted { background-color: #111; color: #111; padding: 0.1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; user-select: none; }
+    </style>
+</head>
+<body>
+    <h1>Procès-verbal : Comité de Révision des Protocoles</h1>
+    <div class="statement">
+        Ce document résume l'évaluation annuelle des pratiques de gestion de la douleur pour les procédures ambulatoires. Le comité s'est penché sur la norme de soins concernant les biopsies cervicales et l'insertion de dispositifs intra-utérins (DIU), qui sont actuellement réalisées sans anesthésie locale.
+    </div>
+    <div class="statement">
+        Les directives cliniques en vigueur stipulent que l'intervention ne provoque qu'un léger pincement ou des crampes similaires aux menstruations. Cependant, les notes infirmières post-procédure ont révélé un taux élevé d'évaluations de la douleur dépassant 8 sur l'échelle visuelle analogique. En examinant les dossiers des patientes féminines, <span class="redacted">les descriptions de douleurs aiguës invalidantes et d'épisodes de syncope vasovagale ont été systématiquement notées.</span>
+    </div>
+    <div class="statement">
+        Le directeur du département a fait valoir que la tolérance à la douleur est une mesure hautement subjective. Documenter ces réponses comme des complications nécessiterait une révision coûteuse du temps alloué par procédure. Par conséquent, dans le registre officiel des patientes, <span class="redacted">les scores de douleur extrêmes sont considérés comme des valeurs aberrantes liées à l'anticipation anxieuse et sont retirés des statistiques d'effets indésirables.</span>
+    </div>
+    <div class="statement">
+        Le comité recommande le maintien du protocole actuel. L'ajout d'une analgésie de routine n'est pas cliniquement justifié selon la littérature historique. Le dossier est clos.
+    </div>
+    <script>
+        document.querySelectorAll('.redacted').forEach(el => el.addEventListener('click', () => alert('CENSURÉ: DONNÉES NON PERTINENTES.')));
+    </script>
+</body>
+</html>

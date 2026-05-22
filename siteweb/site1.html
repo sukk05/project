@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Style 1 : Médecine Générale</title>
+    <style>
+        body { background-color: #f8f8f8; color: #111; font-family: 'Courier New', monospace; padding: 5vw; line-height: 1.5; font-size: 1.15rem; }
+        .header { text-align: left; border-bottom: 2px solid #111; padding-bottom: 10px; margin-bottom: 30px; font-weight: bold; }
+        .paragraph { text-align: justify; margin-bottom: 25px; }
+        .redacted { background-color: #0d0d0d; color: #0d0d0d; padding: 0.15em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; cursor: not-allowed; user-select: none; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        MEMORANDUM INTERNE // COMITÉ D'ÉVALUATION CLINIQUE<br>
+        DATE: 22 MAI 2026<br>
+        SUJET: ÉPURATION DES DONNÉES DE LA PHASE III (COMPOSÉ X-77)
+    </div>
+    <div class="paragraph">
+        1. Conformément aux directives de standardisation des données de la phase III, une révision de la cohorte a été effectuée. Le critère d'évaluation principal du nouveau traitement cardiovasculaire repose sur la réduction des douleurs thoraciques aiguës. L'efficacité globale est actuellement mesurée à 82% au sein de la population de contrôle (hommes de 40 à 60 ans).
+    </div>
+    <div class="paragraph">
+        2. Lors de l'examen des données secondaires, des écarts statistiques ont été notés. Pour garantir l'homogénéité de l'étude, les femmes en âge de procréer ont été initialement exclues afin d'éliminer les variables liées aux fluctuations hormonales. Concernant les patientes féminines restantes, <span class="redacted">les symptômes signalés, tels que les nausées, les douleurs à la mâchoire et la fatigue extrême, ont été classés comme des présentations atypiques.</span>
+    </div>
+    <div class="paragraph">
+        3. Le département de biostatistique a conclu que l'inclusion de ces paramètres non standards affaiblirait la valeur p (p-value) de notre étude. Par conséquent, pour les sujets féminins de la cohorte, <span class="redacted">les plaintes pour événements non cardiaques ont été requalifiées en tant que symptômes d'anxiété et retirées des critères d'efficacité principaux.</span>
+    </div>
+    <div class="paragraph">
+        4. Cette méthodologie de filtrage nous permet de présenter un dossier cohérent et solide aux autorités réglementaires. Le rapport final reflétera uniquement les indicateurs de performance standardisés. La soumission du dossier est approuvée.
+    </div>
+    <script>
+        document.querySelectorAll('.redacted').forEach(el => el.addEventListener('click', () => alert('ACCÈS REFUSÉ : DONNÉES FILTRÉES.')));
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Style 2 : Ingénierie de Sécurité</title>
+    <style>
+        body { background-color: #f1f1f1; color: #000; font-family: 'Consolas', 'Courier New', monospace; padding: 4vw; line-height: 1.3; font-size: 1.1rem; }
+        .log-entry { margin-bottom: 20px; border-left: 3px solid #333; padding-left: 15px; text-align: justify; }
+        .timestamp { font-weight: bold; text-decoration: underline; margin-bottom: 5px; display: inline-block; }
+        .redacted { background-color: #000; color: #000; padding: 0.1em 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; user-select: none; }
+    </style>
+</head>
+<body>
+    <h2>// LOGS D'ESSAI DE CHOC FRONTAL - DIRECTIVE 2026</h2>
+    <div class="log-entry">
+        <span class="timestamp">[14:00:00] INITIALISATION:</span><br>
+        Paramétrage de la piste d'essai. Mannequin standard (Homme, 50e centile, 1m75, 77 kg) placé sur le siège conducteur. Ceinture de sécurité et capteurs télémétriques calibrés pour mesurer la décélération et l'impact sur le sternum.
+    </div>
+    <div class="log-entry">
+        <span class="timestamp">[14:15:30] TEST ID #404-A:</span><br>
+        Impact frontal à 64 km/h contre une barrière déformable. Déploiement de l'airbag nominal. Le mannequin standard montre des dommages minimes au thorax (décélération de 35g). L'intégrité structurelle de la cabine est maintenue à 98%. Le véhicule est certifié 5 étoiles pour la sécurité.
+    </div>
+    <div class="log-entry">
+        <span class="timestamp">[15:30:00] MODIFICATION:</span><br>
+        Changement de protocole selon l'annexe B. Test d'impact avec le mannequin réduit (représentant une femme du 5e centile, 1m52, 50 kg). Ajustement du siège : position avancée au maximum pour permettre d'atteindre les pédales, modifiant l'angle de la colonne de direction.
+    </div>
+    <div class="log-entry">
+        <span class="timestamp">[15:45:12] TEST ID #404-B:</span><br>
+        Impact frontal identique (64 km/h). La proximité du volant modifie radicalement la trajectoire d'expansion de l'airbag. Lors de l'évaluation du coup du lapin et des traumatismes thoraciques sur l'anatomie féminine, <span class="redacted">les capteurs cervicaux ont enregistré une force létale de rupture de la nuque, et l'airbag a fracturé le sternum. Le siège n'absorbe pas l'impact pour cette morphologie.</span>
+    </div>
+    <div class="log-entry">
+        <span class="timestamp">[15:55:40] DIAGNOSTIC:</span><br>
+        L'ingénieur en chef note que la rigidité de la ceinture de sécurité est optimisée pour la masse musculaire masculine, provoquant un effet de sous-marinage (glissement sous la ceinture abdominale) chez le modèle réduit, exposant les organes internes à une compression fatale.
+    </div>
+    <div class="log-entry">
+        <span class="timestamp">[16:10:00] ACTION ADMINISTRATIVE:</span><br>
+        Le directeur technique a examiné les résultats critiques du TEST ID #404-B. Étant donné que les normes législatives actuelles n'exigent de réussir les tests qu'avec le mannequin standard masculin, les données de blessures mortelles pour les femmes ont été <span class="redacted">immédiatement classifiées, détruites du serveur principal et retirées du manuel de sécurité pour éviter un rappel coûteux des véhicules.</span>
+    </div>
+    <div class="log-entry">
+        <span class="timestamp">[16:30:00] CLÔTURE:</span><br>
+        Rapport final approuvé sans les données d'anomalie du test B. Validation technique terminée pour la production de masse.
+    </div>
+    <script>
+        document.querySelectorAll('.redacted').forEach(el => el.addEventListener('click', () => alert('ERREUR: FICHIER INTROUVABLE.')));
+    </script>
+</body>
+</html>
